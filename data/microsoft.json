@@ -1,6 +1,12 @@
 {
-  "checked": "2026-11-30T15:25:00+00:00",
+  "checked": "2026-12-01T05:58:00+00:00",
   "consumer": [
+    {
+      "name": "Outlook.com",
+      "status": "Service restored",
+      "title": "Some users in the United States may see delays of up to an hour in mail flow when using Microsoft Outlook",
+      "message": "User impact: Users may have seen delays up to an hour in mail flow when using Microsoft Outlook. Final status: We've confirmed through service-side telemetry that after performing our optimization actions as well as halting the update, the service is back to a healthy state and this issue is remediated. Start time: Monday, November 30, 2026, at 9:00 PM UTC End time: Tuesday, December 1, 2026, at 2:00 AM UTC This is the final update for this event."
+    },
     {
       "name": "Microsoft 365 (Consumer)",
       "status": "Operational",
@@ -45,12 +51,6 @@
     },
     {
       "name": "OneDrive",
-      "status": "Operational",
-      "title": "",
-      "message": ""
-    },
-    {
-      "name": "Outlook.com",
       "status": "Operational",
       "title": "",
       "message": ""
