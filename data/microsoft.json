@@ -1,14 +1,14 @@
 {
-  "checked": "2026-12-07T15:59:00+00:00",
+  "checked": "2026-12-08T04:52:00+00:00",
   "consumer": [
     {
-      "name": "Microsoft 365 (Consumer)",
-      "status": "Operational",
-      "title": "",
-      "message": ""
+      "name": "Microsoft Copilot",
+      "status": "Service restored",
+      "title": "Users may not be receiving responses from Microsoft Copilot to their prompts relating to uploaded local files",
+      "message": "User impact: Users may not have been receiving responses from Microsoft Copilot to their prompts relating to uploaded local files. Final status: We've rolled back the impacting change and validated from monitoring service telemetry that impact is remediated. If users are still experiencing impact, please restart your Copilot session to ensure remediation. Start time: Monday, December 7, 2026, at 6:00 PM UTC End time: Monday, December 7, 2026, at 11:15 PM UTC This is the final update for this eve"
     },
     {
-      "name": "Microsoft Copilot",
+      "name": "Microsoft 365 (Consumer)",
       "status": "Operational",
       "title": "",
       "message": ""
