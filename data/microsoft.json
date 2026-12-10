@@ -1,12 +1,6 @@
 {
-  "checked": "2026-12-09T13:59:00+00:00",
+  "checked": "2026-12-10T04:57:00+00:00",
   "consumer": [
-    {
-      "name": "Outlook.com",
-      "status": "Service degradation",
-      "title": "Some users may be unable to send email messages to intended recipients through Outlook.com",
-      "message": "User impact: Users may be unable to send email messages to intended recipients through Outlook.com. More info: Users may be returned a Non-Delivery Report (NDR). Current status: Our service monitors alerted us to impact to a subset of users who may be unable to send messages to intended recipients in Outlook.com. We're reviewing service telemetry to isolate potential sources of impact and to determine our next troubleshooting steps. Next update by: Wednesday, December 9, 2026, at 8:30 PM UTC"
-    },
     {
       "name": "Microsoft 365 (Consumer)",
       "status": "Operational",
@@ -51,6 +45,12 @@
     },
     {
       "name": "OneDrive",
+      "status": "Operational",
+      "title": "",
+      "message": ""
+    },
+    {
+      "name": "Outlook.com",
       "status": "Operational",
       "title": "",
       "message": ""
